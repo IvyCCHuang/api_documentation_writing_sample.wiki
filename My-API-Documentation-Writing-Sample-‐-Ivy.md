@@ -19,6 +19,8 @@ Authorization: Bearer sk_test_51ODP0pERvan9WDVFVk3T6NCJcMcTETt3reK6tG1fpMSi4Z1BM
 
 What are the requests you can use? 
 What can you expect in a response?
+200 OK
+400 Bad Request
 
 ## Functionality
 What can you do using the Stripe API?
@@ -34,6 +36,7 @@ GET operation is possible only for this request.
 END point for this operation:
 >`{{baseUrl}}/v1/balance`
 
+#### Responses
 Response will return standard codes.
 
 Code 200: OK
@@ -59,3 +62,8 @@ Code 200: OK
         }
     ]
 }
+
+#### Parameters
+
+`parameter 1`: this is when you should use it: type; optional/mandatory; do we have prefixed value? enter an example...
+
